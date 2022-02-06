@@ -1,4 +1,4 @@
-### EXISTS::
+### EXISTS ###
 
 The **EXISTS** operator only cares about the number of rows returned from the subquery, not the content of the rows. This works similar to inner join.<br>To understand this clearly, Lets say there is a customer table with unique entries of customers.<br>A payment table that has payment history of each customer.
 That means the payment table can have multiple entries for a given customer id.<br><br>Let's see how the **inner join** differs with **exists**.

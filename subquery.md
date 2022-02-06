@@ -4,7 +4,7 @@ The **EXISTS** operator only cares about the number of rows returned from the su
 That means the payment table can have multiple entries for a given customer id.<br><br>Let's see how the **inner join** differs with **exists**.
 
             
-![image](https://user-images.githubusercontent.com/17306379/152662911-f59dd734-50ce-488d-b8f1-4201145e7066.png) ![InnerJoin-Exists-3](https://user-images.githubusercontent.com/17306379/152662942-40112f4d-edd8-444b-bb44-bcf8843d506f.jpg)
+![image](https://user-images.githubusercontent.com/17306379/152662911-f59dd734-50ce-488d-b8f1-4201145e7066.png)![InnerJoin-Exists-3](https://user-images.githubusercontent.com/17306379/152662942-40112f4d-edd8-444b-bb44-bcf8843d506f.jpg)
 	
 <br>The difference is the right side query with **EXITS** returns at most one row for each row in the customer table even though there are some corresponding rows in the payment table. That's the reason the first query resulted duplicate entries where as the second query resulted the unique entries.<br><br>To prove this point let's add group by to both of the above SQL queries.
 

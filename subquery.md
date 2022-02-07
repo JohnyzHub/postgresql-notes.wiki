@@ -16,14 +16,14 @@ For the customer#1, The query on the first query has count 30 where as the secon
 
 ### GROUP BY ### 
 
-The GROUP BY clause divides the rows returned from the SELECT statement into groups. For each group, you can apply an aggregate function.
-Below is an example of using group by. Lets say the table FILM has the details such as id, title, length of the movie. The other table FILM_CATEGORY has the category of the film.
+The **GROUP BY** clause divides the rows returned from the SELECT statement into groups. For each group, you can apply an aggregate function.
+Below is an example of using group by. Lets say the table **FILM** has the details such as id, title, length of the movie. The other table **FILM_CATEGORY** has the category of the film.
 
 ![Film](https://user-images.githubusercontent.com/17306379/152722636-2964157c-f7dd-4bb8-a2ce-b26b2dd89e2e.jpg)
 
 ![film_category](https://user-images.githubusercontent.com/17306379/152722638-9f6861fd-11cf-4c13-b250-be61a233d86d.jpg)
 
-<br>The below query shows the details of the film that has maximum length in each category.
+<br>The below query shows the details of the film(s) that/those has/have maximum length in each category.
 
 <br>
 
